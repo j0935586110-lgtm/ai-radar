@@ -1,0 +1,10 @@
+# 雙北 AI 聚會雷達
+
+> 每週雙北實體 AI 交流活動索引。以台灣時間為準。
+
+只提供公開、唯讀資料。請核對資料更新時間、活動日期、原始報名頁；缺少地址時不得猜測。站內分享不是正式報名。
+
+## 活動資料
+- [JSON 活動資料](https://j0935586110-lgtm.github.io/ai-radar/events.json): 機器可讀的活動陣列。
+- [Markdown 活動清單](https://j0935586110-lgtm.github.io/ai-radar/events.md): 適合直接閱讀及摘要。
+- [網站](https://j0935586110-lgtm.github.io/ai-radar/): 可直接閱讀的 HTML 與 Schema.org Event 結構化資料。
