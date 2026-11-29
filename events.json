@@ -1,5 +1,5 @@
 {
-  "updated": "11/29 07:57",
+  "updated": "11/29 08:04",
   "status": "已核實活動快照；實際報名以原始活動頁為準",
   "events": [
     {
@@ -9,7 +9,7 @@
       "city": "台北",
       "area": "信義區",
       "name": "MarTech｜AI Agent 如何從試行走向落地",
-      "price": "免費｜已結束售票",
+      "price": "免費",
       "desc": "企業 Agent 導入框架、實際案例與安全應用。",
       "kind": "企業論壇",
       "url": "https://eventgo.bnextmedia.com.tw/event/detail/e440970699d71f827aa9c1c4bfc24feb",
@@ -18,7 +18,9 @@
       "address": "台北市信義區信義路五段1號",
       "image_url": "https://image-cdn.learnin.tw/bnextmedia/image/album/2026-11/aqff-1793614391.jpg?w=600&output=webp",
       "image_type": "event",
-      "image_source": "數位時代 Event Go"
+      "image_source": "數位時代 Event Go",
+      "registration_status": "開放報名",
+      "registration_checked_at": "2026-11-29T08:04+08:00"
     },
     {
       "id": "martech-native",
@@ -27,7 +29,7 @@
       "city": "台北",
       "area": "信義區",
       "name": "MarTech｜從零打造 AI Native 新常態",
-      "price": "免費｜已結束售票",
+      "price": "免費",
       "desc": "企業 AI 轉型、行銷團隊與組織協作。",
       "kind": "企業論壇",
       "url": "https://eventgo.bnextmedia.com.tw/event/detail/9c1280c6aac74227702e5d5d0a411787",
@@ -36,7 +38,9 @@
       "address": "台北市信義區信義路五段1號",
       "image_url": "https://image-cdn.learnin.tw/bnextmedia/image/album/2026-11/qjqa-1793700250.jpg?w=600&output=webp",
       "image_type": "event",
-      "image_source": "數位時代 Event Go"
+      "image_source": "數位時代 Event Go",
+      "registration_status": "開放報名",
+      "registration_checked_at": "2026-11-29T08:04+08:00"
     },
     {
       "id": "gvm-ai",

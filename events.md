@@ -1,22 +1,24 @@
 # 雙北 AI 聚會雷達
 活動週期：2026-11-30 至 2026-12-06（台灣時間）
-資料更新：11/29 07:57
+資料更新：11/29 08:04
 已核實活動快照；實際報名以原始活動頁為準
 
 ## 2026-11-30 13:30–14:50｜MarTech｜AI Agent 如何從試行走向落地
 - 地點：台北 信義區 台北市信義區信義路五段1號
-- 費用：免費｜已結束售票
+- 費用：免費
 - 類型：企業論壇
 - 簡介：企業 Agent 導入框架、實際案例與安全應用。
 - 原始活動與報名：https://eventgo.bnextmedia.com.tw/event/detail/e440970699d71f827aa9c1c4bfc24feb
+- 報名狀態：開放報名（查核：2026-11-29T08:04+08:00）
 - 活動封面：https://image-cdn.learnin.tw/bnextmedia/image/album/2026-11/aqff-1793614391.jpg?w=600&output=webp
 
 ## 2026-11-30 15:30–16:50｜MarTech｜從零打造 AI Native 新常態
 - 地點：台北 信義區 台北市信義區信義路五段1號
-- 費用：免費｜已結束售票
+- 費用：免費
 - 類型：企業論壇
 - 簡介：企業 AI 轉型、行銷團隊與組織協作。
 - 原始活動與報名：https://eventgo.bnextmedia.com.tw/event/detail/9c1280c6aac74227702e5d5d0a411787
+- 報名狀態：開放報名（查核：2026-11-29T08:04+08:00）
 - 活動封面：https://image-cdn.learnin.tw/bnextmedia/image/album/2026-11/qjqa-1793700250.jpg?w=600&output=webp
 
 ## 2026-12-01 09:00–11:55｜遠見｜未來AI未來產業國際論壇
