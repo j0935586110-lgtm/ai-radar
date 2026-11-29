@@ -1,5 +1,5 @@
 {
-  "updated": "11/29 08:04",
+  "updated": "11/29 08:07",
   "status": "已核實活動快照；實際報名以原始活動頁為準",
   "events": [
     {
@@ -20,7 +20,7 @@
       "image_type": "event",
       "image_source": "數位時代 Event Go",
       "registration_status": "開放報名",
-      "registration_checked_at": "2026-11-29T08:04+08:00"
+      "registration_checked_at": "2026-11-29T08:07+08:00"
     },
     {
       "id": "martech-native",
@@ -40,7 +40,7 @@
       "image_type": "event",
       "image_source": "數位時代 Event Go",
       "registration_status": "開放報名",
-      "registration_checked_at": "2026-11-29T08:04+08:00"
+      "registration_checked_at": "2026-11-29T08:07+08:00"
     },
     {
       "id": "gvm-ai",
@@ -75,17 +75,20 @@
     {
       "id": "sme-ai",
       "date": "2026-12-02",
-      "time": "14:00–16:30",
+      "time": "14:00–16:30（13:30 報到）",
       "city": "新北",
       "area": "新莊區",
       "name": "新北中小企業 AI 轉型與輔導交流會",
-      "price": "費用見報名表",
-      "desc": "經濟部產業發展署：AI 導入、政府輔導與企業合作。 報名表由原公告提供。",
+      "price": "免費",
+      "desc": "經濟部產業發展署：AI 導入實戰、政府輔導、創櫃資源及企業合作。免費參加，名額有限，現場備有餐點。",
       "kind": "企業交流",
       "url": "https://www.tfpa.org.tw/big5/news/news_detail.php?newsid=11500268&type=1",
-      "place": "兜咖啡",
+      "place": "D'or caf'e 兜咖啡",
       "source": "台灣流體傳動工業同業公會",
-      "address": "新北市新莊區五工路66號1樓"
+      "address": "新北市新莊區五工路66號1樓",
+      "registration_url": "https://forms.gle/AFxPDWjvJ1o3dvvz5",
+      "registration_status": "開放報名",
+      "registration_checked_at": "2026-11-29T08:07+08:00"
     },
     {
       "id": "agora",
