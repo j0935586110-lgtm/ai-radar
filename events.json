@@ -37,7 +37,10 @@
       "source": "Codex Community Events / Luma",
       "address": "",
       "registration_status": "額滿",
-      "registration_checked_at": "2026-12-13"
+      "registration_checked_at": "2026-12-13",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/pt/ac36d6e8-39b3-47a9-802c-52e514183ec6.png",
+      "image_type": "event",
+      "image_source": "Codex Community Events / Luma"
     },
     {
       "id": "women-who-ai",
@@ -54,7 +57,10 @@
       "source": "Women Who AI / Luma",
       "address": "台北市萬華區武昌街二段83之6號3樓",
       "registration_status": "有報名入口｜名額有限",
-      "registration_checked_at": "2026-12-13"
+      "registration_checked_at": "2026-12-13",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/gq/56db5bcc-43a6-4f87-84fa-b0f4cd2c9832.png",
+      "image_type": "event",
+      "image_source": "Women Who AI / Luma"
     },
     {
       "id": "nccu-nextbit-1214",
@@ -106,7 +112,10 @@
       "source": "trAIgon / Luma / SkillHub",
       "address": "",
       "registration_status": "需審核｜日期請再核對",
-      "registration_checked_at": "2026-12-13"
+      "registration_checked_at": "2026-12-13",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/xx/509835df-7137-4059-b956-7b8eb748d03e.jpg",
+      "image_type": "event",
+      "image_source": "trAIgon / Luma / SkillHub"
     },
     {
       "id": "project-ark-styladay",
@@ -123,7 +132,10 @@
       "source": "AI 方舟計畫 / Luma / 主辦方 LinkedIn",
       "address": "",
       "registration_status": "額滿｜可候補",
-      "registration_checked_at": "2026-12-13"
+      "registration_checked_at": "2026-12-13",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/3n/eb6cd795-fd51-4d1b-a3f9-52241d390a98.jpg",
+      "image_type": "event",
+      "image_source": "AI 方舟計畫 / Luma / 主辦方 LinkedIn"
     },
     {
       "id": "iii-ai-industry-1217",
@@ -158,7 +170,10 @@
       "source": "The AI Collective / Luma",
       "address": "",
       "registration_status": "接近額滿｜需審核",
-      "registration_checked_at": "2026-12-13"
+      "registration_checked_at": "2026-12-13",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/8h/748111b3-7ccd-46f8-ac1e-c3ad70329782.png",
+      "image_type": "event",
+      "image_source": "The AI Collective / Luma"
     },
     {
       "id": "minara-ai-trading-1217",
@@ -175,7 +190,10 @@
       "source": "Minara.ai / Luma",
       "address": "台北市大安區大安路一段80號B1",
       "registration_status": "可申請加入｜需主辦審核",
-      "registration_checked_at": "2026-12-13"
+      "registration_checked_at": "2026-12-13",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/lt/0e3ba6d7-88bc-4930-a618-d23bc4e506b2.jpg",
+      "image_type": "event",
+      "image_source": "Minara.ai / Luma"
     },
     {
       "id": "fintech-taipei-day1",
@@ -210,7 +228,10 @@
       "source": "EDA / ACCUPASS",
       "address": "台北市大同區承德路三段287號C棟",
       "registration_status": "名額待確認",
-      "registration_checked_at": "2026-12-13"
+      "registration_checked_at": "2026-12-13",
+      "image_url": "https://static.accupass.com/eventbanner/2606151051311763011417.jpg",
+      "image_type": "event",
+      "image_source": "EDA / ACCUPASS"
     },
     {
       "id": "lenny-product",
@@ -227,7 +248,10 @@
       "source": "Lenny’s Newsletter / PostHog / Luma / Confs.ai",
       "address": "",
       "registration_status": "需審核｜19:45 後不保證入場",
-      "registration_checked_at": "2026-12-13"
+      "registration_checked_at": "2026-12-13",
+      "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=1920,height=1920/uploads/v6/5de98013-4648-499c-9514-882e34984b65.jpg",
+      "image_type": "event",
+      "image_source": "Lenny’s Newsletter / PostHog / Luma / Confs.ai"
     },
     {
       "id": "jcmit-ai-agent-1219",
@@ -297,7 +321,10 @@
       "source": "Guide Star / ACCUPASS",
       "address": "台北市中正區重慶南路一段95號11樓",
       "registration_status": "主辦方顯示開放報名",
-      "registration_checked_at": "2026-12-13"
+      "registration_checked_at": "2026-12-13",
+      "image_url": "https://static.accupass.com/eventbanner/2611100333231749090591.jpg",
+      "image_type": "event",
+      "image_source": "Guide Star / ACCUPASS"
     },
     {
       "id": "kenkyu-manus-1220",
@@ -314,7 +341,10 @@
       "source": "研究設／Threads 公開公告／ACCUPASS",
       "address": "台北市中山區吉林路144巷8號B1",
       "registration_status": "票況以 ACCUPASS 為準",
-      "registration_checked_at": "2026-12-13"
+      "registration_checked_at": "2026-12-13",
+      "image_url": "https://static.accupass.com/eventbanner/2610120838231784982315.jpg",
+      "image_type": "event",
+      "image_source": "研究設／Threads 公開公告／ACCUPASS"
     }
   ],
   "watchlist": [
