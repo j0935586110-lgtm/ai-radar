@@ -1,7 +1,7 @@
 {
   "week_start": "2026-12-13",
   "week_end": "2026-12-20",
-  "updated": "12/13 09:25",
+  "updated": "12/13 09:27",
   "status": "已核實活動快照；實際報名以原始活動頁為準",
   "events": [
     {
@@ -297,6 +297,23 @@
       "source": "Guide Star / ACCUPASS",
       "address": "台北市中正區重慶南路一段95號11樓",
       "registration_status": "主辦方顯示開放報名",
+      "registration_checked_at": "2026-12-13"
+    },
+    {
+      "id": "kenkyu-manus-1220",
+      "date": "2026-12-20",
+      "time": "14:00–17:30",
+      "city": "台北",
+      "area": "中山區",
+      "name": "AI 小聚 × 布袋戲派對｜2026 歲末同樂感謝祭",
+      "price": "早鳥 NT$500／一般 NT$600",
+      "desc": "AI 創作者與藝文社群跨界交流，Manus AI 為合作夥伴；以布袋戲、影片與社交活動為主，非技術工作坊。",
+      "kind": "創作者交流",
+      "url": "https://www.accupass.com/event/2610120844019865756150",
+      "place": "敘舊布袋戲園",
+      "source": "研究設／Threads 公開公告／ACCUPASS",
+      "address": "台北市中山區吉林路144巷8號B1",
+      "registration_status": "票況以 ACCUPASS 為準",
       "registration_checked_at": "2026-12-13"
     }
   ],
