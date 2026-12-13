@@ -1,8 +1,8 @@
 {
   "week_start": "2026-12-13",
   "week_end": "2026-12-20",
-  "updated": "12/13",
-  "status": "週日過渡版（含今日）；雙北實體活動，票況以主辦頁為準",
+  "updated": "12/13 09:25",
+  "status": "已核實活動快照；實際報名以原始活動頁為準",
   "events": [
     {
       "id": "devfest-taipei",
@@ -54,6 +54,23 @@
       "source": "Women Who AI / Luma",
       "address": "台北市萬華區武昌街二段83之6號3樓",
       "registration_status": "有報名入口｜名額有限",
+      "registration_checked_at": "2026-12-13"
+    },
+    {
+      "id": "nccu-nextbit-1214",
+      "date": "2026-12-14",
+      "time": "09:00–12:00",
+      "city": "台北",
+      "area": "文山區",
+      "name": "2026 NextBit 資訊創新專題展",
+      "price": "費用待確認",
+      "desc": "近百組 AI 與資訊跨域學生專題、研究成果；12/14 中午至 12/16 中午另有靜態展覽。",
+      "kind": "學術交流",
+      "url": "https://iaic.nccu.edu.tw/news/264",
+      "place": "國立政治大學四維堂",
+      "source": "政大人工智慧跨域研究中心",
+      "address": "",
+      "registration_status": "官方邀請參與｜入場方式待確認",
       "registration_checked_at": "2026-12-13"
     },
     {
@@ -109,6 +126,24 @@
       "registration_checked_at": "2026-12-13"
     },
     {
+      "id": "iii-ai-industry-1217",
+      "date": "2026-12-17",
+      "time": "13:00–16:30",
+      "city": "台北",
+      "area": "大同區",
+      "name": "AI 產業深化暨多元人才共育計畫成果推廣活動",
+      "price": "免費",
+      "desc": "企業 AI Agent、權限治理、跨平台開發與製造業導入，八家業者設攤供合作交流。官方議程至16:30，報名系統列至17:00。",
+      "kind": "企業交流",
+      "url": "https://investai.adi.gov.tw/activity/29",
+      "registration_url": "https://ievents.iii.org.tw/EventS.aspx?id=3270&t=0",
+      "place": "digiBlock C 數位創新基地",
+      "source": "數位產業署／資策會",
+      "address": "台北市大同區承德路三段287號C棟1樓",
+      "registration_status": "報名截止12/16 23:59｜剩餘名額待確認",
+      "registration_checked_at": "2026-12-13"
+    },
+    {
       "id": "gemini-build-night",
       "date": "2026-12-17",
       "time": "18:30–22:00",
@@ -123,6 +158,23 @@
       "source": "The AI Collective / Luma",
       "address": "",
       "registration_status": "接近額滿｜需審核",
+      "registration_checked_at": "2026-12-13"
+    },
+    {
+      "id": "minara-ai-trading-1217",
+      "date": "2026-12-17",
+      "time": "18:30–22:00",
+      "city": "台北",
+      "area": "大安區",
+      "name": "Human vs. AI Trading Night",
+      "price": "免費",
+      "desc": "AI 交易助手產品展示與開發團隊交流；18:00 開放入場。",
+      "kind": "產品交流",
+      "url": "https://luma.com/xas7uh0l",
+      "place": "Sitdown Taipei",
+      "source": "Minara.ai / Luma",
+      "address": "台北市大安區大安路一段80號B1",
+      "registration_status": "可申請加入｜需主辦審核",
       "registration_checked_at": "2026-12-13"
     },
     {
@@ -175,6 +227,24 @@
       "source": "Lenny’s Newsletter / PostHog / Luma / Confs.ai",
       "address": "",
       "registration_status": "需審核｜19:45 後不保證入場",
+      "registration_checked_at": "2026-12-13"
+    },
+    {
+      "id": "jcmit-ai-agent-1219",
+      "date": "2026-12-19",
+      "time": "08:45–16:40",
+      "city": "台北",
+      "area": "內湖區",
+      "name": "JCMIT 2026 國際醫學資訊聯合研討會",
+      "price": "免費（一般與會者）",
+      "desc": "AI Agent 系統可信度、本地模型與智慧醫療應用；中午會員大會限會員。一般民眾可報名。",
+      "kind": "學術論壇",
+      "url": "https://jcmit2026.medinfo.org.tw/",
+      "registration_url": "https://forms.gle/xuE47kVz1JTRSHjq9",
+      "place": "三軍總醫院 B1 第一演講廳",
+      "source": "台灣醫學資訊學會／三軍總醫院",
+      "address": "台北市內湖區成功路二段325號",
+      "registration_status": "報名截止12/14｜剩餘名額待確認",
       "registration_checked_at": "2026-12-13"
     },
     {
@@ -236,24 +306,6 @@
       "status": "本週場次尚未確認",
       "url": "https://www.threads.com/@_diveai",
       "note": "原始歷史貼文非本週公告；日期、地點與參加方式以主辦方最新公告為準。"
-    },
-    {
-      "name": "VC x Founders AI Fundamentals Mixer",
-      "status": "日期有衝突，待確認",
-      "url": "https://luma.com/iewsxa0r",
-      "note": "不同索引列 12/16 或 12/17，暫不列正式場次。"
-    },
-    {
-      "name": "Creative Media Gathering #41",
-      "status": "活動索引顯示 12/18，主辦日期待核對",
-      "url": "https://luma.com/pb83q044",
-      "note": "AI 與互動藝術交流。"
-    },
-    {
-      "name": "Elastic 2026 年度技術精華解析",
-      "status": "12/16 11:00–12:00 線上（不列實體清單）",
-      "url": "https://www.omniwaresoft.com.tw/all-events/elastic-event/2026-12-16-elastic-webinar/",
-      "note": "免費，限符合資格的企業或技術人員。"
     }
   ]
 }
